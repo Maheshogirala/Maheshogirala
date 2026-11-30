@@ -1,4 +1,3 @@
-```html
 <!-- Header with profile image -->
 <p align="center">
   <img src="https://avatars.githubusercontent.com/u/129881178?s=400&u=d6f20dd5f43061a31e28aaa0f696c8df7fe0b3e8&v=4" alt="Mahesh Ogirala">
